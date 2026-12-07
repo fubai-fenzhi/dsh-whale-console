@@ -1,10 +1,7 @@
 # dsh-whale-console · 鲸鱼娘控制台
 
+- **0.2.4** · 2026-12-08 · 一键关闭补上本地模型端口 8080/11434；关闭结果区分 port/pet，失败带 pid/port 不静默
 DSH 插件：在设置页一键管理本地桌面宠物、本地语音和本地模型。仅支持 Windows。
-
-## 视频讲解
-
-- [5 盏灯看清：谁在跑，谁在烧钱](https://www.bilibili.com/video/BV1sT11zNETx/)（99 秒）
 
 ## 配置
 
